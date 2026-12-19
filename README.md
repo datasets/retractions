@@ -5,7 +5,7 @@ How many scientific papers are retracted, by whom and why? This dataset holds ev
 - **2023 was the record year.** Journals retracted about 13,400 papers in 2023, more than twice as many as in 2022 or 2024. Almost 10,000 were at Hindawi, a Wiley-owned publisher that withdrew thousands of papers produced by paper mills.
 - **Paper mills are a recent problem.** Retractions citing paper mills, businesses that sell fabricated papers, were almost unknown before 2020; they account for about 11,700 retractions since, two-thirds of them in 2023.
 - **China appears on more than half.** Authors based in China are on about 37,600 retractions, 54% of the total, ahead of India and the United States (about 6,500 each).
-- **The other spike was conference papers.** The 2010-11 peak, about 9,000 retractions, came mostly from IEEE withdrawing conference proceedings.
+- **The other spike was conference papers.** The 2010-11 peak, about 10,000 retractions, came mostly from IEEE, which withdrew about 8,500 conference papers.
 
 ## Data
 
