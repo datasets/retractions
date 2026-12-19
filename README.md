@@ -2,10 +2,10 @@ How many scientific papers are retracted, by whom and why? This dataset holds ev
 
 ## What stands out
 
-- **2023 was the record year.** Journals retracted about 13,400 papers in 2023, more than twice as many as in 2022 or 2024. Almost 10,000 were at Hindawi, a Wiley-owned publisher that withdrew thousands of papers produced by paper mills.
-- **Paper mills are a recent problem.** Retractions citing paper mills, businesses that sell fabricated papers, were almost unknown before 2020; they account for about 11,700 retractions since, two-thirds of them in 2023.
-- **China appears on more than half.** Authors based in China are on about 37,600 retractions, 54% of the total, ahead of India and the United States (about 6,500 each).
-- **The other spike was conference papers.** The 2010-11 peak, about 10,000 retractions, came mostly from IEEE, which withdrew about 8,500 conference papers.
+- **2023 was the record year.** Journals retracted about 13,400 papers in 2023, more than twice as many as in 2022 or 2024. Almost 10,000 were at Hindawi, then owned by Wiley, which withdrew thousands of papers produced by paper mills.
+- **Paper mills are a recent problem.** Retractions citing paper mills, businesses that sell fabricated papers, were almost unknown before 2020; they account for about 11,700 retractions since, almost 60% of them in 2023.
+- **China appears on more than half.** Authors based in China are on about 37,600 retractions, 54% of the total, ahead of India and the United States (about 6,500 each); the Hindawi and IEEE mass retractions account for over 40% of China's total.
+- **The other spike was conference papers.** The 2010-11 peak, about 10,000 retractions, came mostly from IEEE, which withdrew about 8,500 conference papers; Retraction Watch found them only in 2015, and many of their notice dates are uncertain.
 
 ## Data
 
@@ -17,11 +17,11 @@ Years are the years of the notice, not of the original paper. A paper with autho
 
 ## Method and caveats
 
-Retraction Watch finds notices on publisher websites, in scholarly databases and from tips, and codes the reasons with its own controlled list; its coverage of retractions is more complete than of corrections and expressions of concern. Notices are often added months after they appear, and reasons such as paper mills are often attributed later, so the latest year and its reasons will rise. Publisher names are as Retraction Watch records them; some publishers appear under more than one name (for example Springer and Springer Nature). Author lists, affiliations, URLs and notes are left out of `notices.csv` to keep it small; they are in the source file. About 50 notices with no known date (coded 1970 in the source) are in `notices.csv` but not in the yearly tables. Counts are not adjusted for the number of papers published, which has grown over time.
+Retraction Watch finds notices on publisher websites, in scholarly databases and from tips, and codes the reasons with its own controlled list, which also includes tags about the process and the notice (for example "Investigation by Journal/Publisher", "Notice - Limited or No Information" or "Date of Article and/or Notice Unknown"), so not every entry in the reason table is a reason; its coverage of retractions is more complete than of corrections and expressions of concern. Notices are often added months after they appear, and reasons such as paper mills are often attributed later, so the latest year and its reasons will rise. Publisher names are as Retraction Watch records them; some publishers appear under more than one name (for example Springer and Springer Nature). Author lists, affiliations, URLs and notes are left out of `notices.csv` to keep it small; they are in the source file. The yearly tables start in 1980: 53 retractions dated earlier, most with unknown dates coded as placeholders, are in `notices.csv` but not in the tables. Counts are not adjusted for the number of papers published, which has grown over time.
 
 ## Source and licence
 
-[Retraction Watch database](https://gitlab.com/crossref/retraction-watch-data), published by Crossref, retrieved 19 December 2026 (the copy generated on 18 December 2026); Crossref's description of the data is in `archive/`. Crossref states no licence; it describes the database as made publicly available. Credit Retraction Watch and Crossref.
+[Retraction Watch database](https://gitlab.com/crossref/retraction-watch-data), published by Crossref, retrieved 19 December 2026 (the copy generated on 18 December 2026); Crossref's description of the data is in `archive/`. There is no licence. [Crossref](https://www.crossref.org/blog/retraction-watch-retractions-now-in-the-crossref-api/): "While Crossref metadata is freely available to reuse without a license, if you make use of the Retraction Watch retraction metadata in a published work, we kindly request that you provide a citation to the source." Credit Retraction Watch and Crossref.
 
 ## Upkeep
 

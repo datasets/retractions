@@ -1,7 +1,7 @@
 {
   "name": "retractions",
   "title": "Retracted Scientific Papers (Retraction Watch)",
-  "description": "Journals retracted a record 13,400 papers in 2023, almost 10,000 of them from one publisher, Hindawi, after it found papers produced by paper mills. Every retraction and expression of concern in the Retraction Watch database, about 75,000 notices, with retractions counted by year, author country, publisher and reason. From the Retraction Watch database, made public by Crossref, updated weekly.",
+  "description": "Journals retracted a record 13,400 papers in 2023, almost 10,000 of them from one publisher, Hindawi, after it found papers produced by paper mills. Every notice in the Retraction Watch database (retractions, expressions of concern, corrections and reinstatements), about 75,000, with retractions counted by year, author country, publisher and reason. From the Retraction Watch database, made public by Crossref, updated weekly.",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
@@ -19,8 +19,8 @@
   "licenses": [
     {
       "name": "other-at",
-      "title": "No licence stated. Crossref acquired the Retraction Watch database in 2023 and has made it publicly available; credit Retraction Watch and Crossref.",
-      "path": "https://gitlab.com/crossref/retraction-watch-data"
+      "title": "No licence. Crossref: \"While Crossref metadata is freely available to reuse without a license, if you make use of the Retraction Watch retraction metadata in a published work, we kindly request that you provide a citation to the source.\" Credit Retraction Watch and Crossref.",
+      "path": "https://www.crossref.org/blog/retraction-watch-retractions-now-in-the-crossref-api/"
     }
   ],
   "sources": [
@@ -287,7 +287,7 @@
     {
       "name": "per-year",
       "title": "Retractions hit a record 13,400 in 2023, most of them at one publisher, Hindawi",
-      "description": "Papers retracted each year, by date of the retraction notice, 1995 to 2025. The 2010-11 peak is mostly IEEE conference papers.",
+      "description": "Papers retracted each year, by date of the retraction notice, 1995 to 2025. The 2010-11 peak is mostly IEEE conference papers whose notice dates are uncertain.",
       "resourceName": "notices-per-year",
       "specType": "plot",
       "spec": {
