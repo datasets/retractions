@@ -1,0 +1,2132 @@
+year,country,retractions
+1980,United States,11
+1980,India,1
+1980,Iraq,1
+1980,United Kingdom,1
+1980,Unknown,1
+1981,United States,2
+1981,Germany,1
+1981,Norway,1
+1982,United States,4
+1982,Australia,1
+1982,Canada,1
+1983,United States,13
+1984,United States,4
+1984,Australia,3
+1984,New Zealand,1
+1984,Unknown,1
+1985,United States,11
+1985,France,1
+1985,United Kingdom,1
+1985,Unknown,1
+1986,United States,20
+1986,Unknown,7
+1986,Japan,1
+1987,United States,12
+1988,United States,3
+1988,Argentina,2
+1988,Finland,1
+1988,United Kingdom,1
+1989,United States,12
+1989,United Kingdom,3
+1989,Israel,1
+1990,United States,10
+1990,France,2
+1990,Canada,1
+1990,Germany,1
+1990,Japan,1
+1990,Netherlands,1
+1990,Switzerland,1
+1990,United Kingdom,1
+1990,Unknown,1
+1991,United States,18
+1991,Switzerland,2
+1991,Canada,1
+1991,Germany,1
+1991,India,1
+1991,Japan,1
+1992,United States,16
+1992,Canada,2
+1992,Japan,2
+1992,Belgium,1
+1992,France,1
+1992,Germany,1
+1992,India,1
+1992,Netherlands,1
+1992,Unknown,1
+1993,United States,21
+1993,Canada,6
+1993,France,4
+1993,India,1
+1993,Sweden,1
+1993,Taiwan,1
+1993,United Kingdom,1
+1993,Unknown,1
+1994,United States,16
+1994,Canada,3
+1994,Australia,1
+1994,France,1
+1994,Germany,1
+1994,India,1
+1994,Italy,1
+1994,Japan,1
+1995,United States,12
+1995,United Kingdom,9
+1995,Belgium,1
+1995,Canada,1
+1995,China,1
+1995,Finland,1
+1995,Germany,1
+1995,Japan,1
+1995,New Zealand,1
+1996,United States,14
+1996,Unknown,8
+1996,Japan,2
+1996,United Kingdom,2
+1996,Israel,1
+1996,Sweden,1
+1997,United States,23
+1997,Germany,8
+1997,Unknown,6
+1997,Poland,3
+1997,Canada,2
+1997,Switzerland,2
+1997,United Kingdom,2
+1997,France,1
+1997,India,1
+1997,Japan,1
+1997,Netherlands,1
+1998,United States,18
+1998,Poland,14
+1998,Unknown,10
+1998,Germany,8
+1998,Japan,4
+1998,United Kingdom,4
+1998,Italy,3
+1998,Switzerland,3
+1998,Taiwan,3
+1998,Kuwait,2
+1998,Australia,1
+1998,Canada,1
+1998,Egypt,1
+1998,India,1
+1998,Indonesia,1
+1998,Ireland,1
+1998,Israel,1
+1999,United States,18
+1999,Germany,15
+1999,Japan,6
+1999,Canada,5
+1999,China,3
+1999,Unknown,3
+1999,Switzerland,2
+1999,United Kingdom,2
+1999,Hong Kong,1
+1999,Ireland,1
+1999,Netherlands,1
+1999,Poland,1
+1999,South Korea,1
+1999,Spain,1
+1999,Sweden,1
+2000,United States,15
+2000,Germany,5
+2000,Italy,3
+2000,Japan,3
+2000,United Kingdom,3
+2000,France,2
+2000,India,2
+2000,Belgium,1
+2000,Brazil,1
+2000,China,1
+2000,Hong Kong,1
+2000,Poland,1
+2000,Saudi Arabia,1
+2000,Spain,1
+2000,Sweden,1
+2000,Turkey,1
+2000,Unknown,1
+2001,United States,18
+2001,Canada,3
+2001,China,3
+2001,Japan,3
+2001,Spain,3
+2001,United Kingdom,3
+2001,Germany,2
+2001,Denmark,1
+2001,Egypt,1
+2001,France,1
+2001,India,1
+2001,Israel,1
+2001,Palestine,1
+2001,South Africa,1
+2001,Switzerland,1
+2001,United Arab Emirates,1
+2001,Unknown,1
+2002,United States,56
+2002,Japan,19
+2002,United Kingdom,15
+2002,Germany,8
+2002,Italy,7
+2002,Australia,5
+2002,Canada,4
+2002,China,4
+2002,Switzerland,4
+2002,Greece,3
+2002,South Korea,3
+2002,Finland,2
+2002,France,2
+2002,Hong Kong,2
+2002,India,2
+2002,Portugal,2
+2002,Spain,2
+2002,Mexico,1
+2002,Netherlands,1
+2002,Norway,1
+2002,Singapore,1
+2002,Slovenia,1
+2002,Sweden,1
+2002,Taiwan,1
+2002,Turkey,1
+2003,United States,44
+2003,Germany,12
+2003,China,7
+2003,Japan,6
+2003,France,5
+2003,Italy,5
+2003,Netherlands,4
+2003,Canada,3
+2003,Switzerland,3
+2003,Unknown,3
+2003,Moldova,2
+2003,Poland,2
+2003,Taiwan,2
+2003,United Kingdom,2
+2003,Argentina,1
+2003,Austria,1
+2003,Czech Republic,1
+2003,Finland,1
+2003,Hong Kong,1
+2003,Hungary,1
+2003,Ireland,1
+2003,Norway,1
+2003,Portugal,1
+2003,Romania,1
+2003,South Korea,1
+2003,Spain,1
+2003,Sweden,1
+2003,Turkey,1
+2004,United States,44
+2004,Unknown,17
+2004,China,12
+2004,India,8
+2004,Japan,7
+2004,Germany,6
+2004,Australia,5
+2004,Italy,5
+2004,United Kingdom,5
+2004,Netherlands,4
+2004,South Korea,4
+2004,Austria,3
+2004,Finland,3
+2004,France,3
+2004,Indonesia,3
+2004,Serbia,3
+2004,Poland,2
+2004,Switzerland,2
+2004,Thailand,2
+2004,Turkey,2
+2004,Brazil,1
+2004,Chile,1
+2004,Ethiopia,1
+2004,Hungary,1
+2004,Iran,1
+2004,Montenegro,1
+2004,New Zealand,1
+2004,Portugal,1
+2004,Romania,1
+2004,Singapore,1
+2004,Sweden,1
+2005,United States,43
+2005,China,12
+2005,Germany,11
+2005,Japan,11
+2005,Unknown,10
+2005,United Kingdom,9
+2005,France,7
+2005,South Korea,7
+2005,Brazil,4
+2005,Canada,4
+2005,India,4
+2005,Italy,4
+2005,Pakistan,4
+2005,Turkey,4
+2005,Australia,3
+2005,Greece,3
+2005,Sweden,3
+2005,Iran,2
+2005,Norway,2
+2005,Algeria,1
+2005,Egypt,1
+2005,Gabon,1
+2005,New Zealand,1
+2005,Russia,1
+2005,Saudi Arabia,1
+2005,South Africa,1
+2005,Spain,1
+2005,Switzerland,1
+2005,Taiwan,1
+2005,Tunisia,1
+2006,United States,86
+2006,South Korea,23
+2006,China,20
+2006,Germany,15
+2006,United Kingdom,14
+2006,Japan,13
+2006,Norway,7
+2006,Canada,6
+2006,France,6
+2006,Greece,6
+2006,India,6
+2006,Italy,6
+2006,Iran,5
+2006,Unknown,5
+2006,Australia,4
+2006,Egypt,4
+2006,Spain,4
+2006,Turkey,4
+2006,Netherlands,3
+2006,Switzerland,3
+2006,Argentina,2
+2006,Brazil,2
+2006,Denmark,2
+2006,Finland,2
+2006,Israel,2
+2006,Serbia,2
+2006,Austria,1
+2006,Ireland,1
+2006,Lebanon,1
+2006,Myanmar (formerly Burma),1
+2006,Nepal,1
+2006,New Zealand,1
+2006,Pakistan,1
+2006,Russia,1
+2006,Sweden,1
+2006,Taiwan,1
+2007,China,95
+2007,United States,90
+2007,India,24
+2007,United Kingdom,18
+2007,South Korea,15
+2007,Iran,10
+2007,Japan,10
+2007,Germany,7
+2007,Italy,7
+2007,Turkey,7
+2007,Taiwan,6
+2007,France,5
+2007,Norway,5
+2007,Unknown,5
+2007,Australia,4
+2007,Canada,4
+2007,Poland,4
+2007,Saudi Arabia,4
+2007,Brazil,3
+2007,Egypt,3
+2007,Greece,3
+2007,Israel,3
+2007,Pakistan,3
+2007,Romania,3
+2007,Singapore,3
+2007,Spain,3
+2007,Belgium,2
+2007,Croatia,2
+2007,Denmark,2
+2007,Hong Kong,2
+2007,Netherlands,2
+2007,South Africa,2
+2007,Sweden,2
+2007,Switzerland,2
+2007,Bangladesh,1
+2007,Cambodia,1
+2007,Czech Republic,1
+2007,Finland,1
+2007,Ghana,1
+2007,Iraq,1
+2007,Jordan,1
+2007,Malaysia,1
+2007,Niger,1
+2007,Slovenia,1
+2007,Thailand,1
+2007,Tunisia,1
+2008,China,130
+2008,United States,90
+2008,India,44
+2008,Japan,34
+2008,United Kingdom,23
+2008,South Korea,21
+2008,Unknown,18
+2008,Italy,12
+2008,Germany,10
+2008,France,8
+2008,Greece,8
+2008,Canada,7
+2008,Denmark,7
+2008,Iran,7
+2008,Taiwan,7
+2008,Singapore,5
+2008,Australia,4
+2008,Gabon,4
+2008,Netherlands,4
+2008,Thailand,4
+2008,Turkey,4
+2008,Austria,3
+2008,Cameroon,3
+2008,Pakistan,3
+2008,Portugal,3
+2008,Saudi Arabia,3
+2008,Spain,3
+2008,Switzerland,3
+2008,Brazil,2
+2008,Croatia,2
+2008,Czech Republic,2
+2008,Egypt,2
+2008,Poland,2
+2008,Sweden,2
+2008,Belgium,1
+2008,Chile,1
+2008,Finland,1
+2008,Hungary,1
+2008,Ireland,1
+2008,Israel,1
+2008,Jordan,1
+2008,Lebanon,1
+2008,Libya,1
+2008,Macau,1
+2008,Malawi,1
+2008,Malaysia,1
+2008,Nigeria,1
+2008,Puerto Rico,1
+2008,Sierra Leone,1
+2008,Trinidad & Tobago,1
+2008,United Arab Emirates,1
+2008,Uruguay,1
+2009,China,719
+2009,United States,144
+2009,United Kingdom,46
+2009,South Korea,44
+2009,India,42
+2009,Japan,25
+2009,Australia,22
+2009,Iran,21
+2009,Germany,19
+2009,Canada,18
+2009,Taiwan,15
+2009,Turkey,14
+2009,Unknown,11
+2009,Egypt,10
+2009,France,10
+2009,Netherlands,10
+2009,South Africa,10
+2009,Italy,9
+2009,Spain,9
+2009,Sweden,8
+2009,Malaysia,7
+2009,Greece,6
+2009,Russia,6
+2009,Brazil,5
+2009,Pakistan,5
+2009,Singapore,5
+2009,Thailand,5
+2009,Switzerland,4
+2009,Belgium,3
+2009,Czech Republic,3
+2009,Poland,3
+2009,Saudi Arabia,3
+2009,Tunisia,3
+2009,Croatia,2
+2009,Denmark,2
+2009,Finland,2
+2009,Hungary,2
+2009,United Arab Emirates,2
+2009,Algeria,1
+2009,Argentina,1
+2009,Armenia,1
+2009,Bahrain,1
+2009,Bulgaria,1
+2009,Chile,1
+2009,Georgia,1
+2009,Hong Kong,1
+2009,Indonesia,1
+2009,Jordan,1
+2009,Kenya,1
+2009,Morocco,1
+2009,Nigeria,1
+2009,Norway,1
+2009,Romania,1
+2009,Serbia,1
+2009,Slovenia,1
+2009,Tanzania,1
+2010,China,4230
+2010,United States,168
+2010,Iran,83
+2010,India,77
+2010,United Kingdom,74
+2010,Taiwan,69
+2010,Japan,50
+2010,Germany,46
+2010,Malaysia,41
+2010,South Korea,35
+2010,Canada,34
+2010,Australia,33
+2010,Thailand,26
+2010,Pakistan,19
+2010,Italy,15
+2010,Turkey,14
+2010,France,13
+2010,Czech Republic,11
+2010,Netherlands,10
+2010,Saudi Arabia,9
+2010,Serbia,9
+2010,Singapore,9
+2010,Spain,9
+2010,Unknown,9
+2010,Belgium,8
+2010,Brazil,8
+2010,New Zealand,7
+2010,Greece,6
+2010,Indonesia,6
+2010,Egypt,5
+2010,Finland,5
+2010,Hungary,5
+2010,Norway,5
+2010,Sweden,5
+2010,Austria,4
+2010,Jordan,4
+2010,Denmark,3
+2010,Hong Kong,3
+2010,Mexico,3
+2010,Russia,3
+2010,South Africa,3
+2010,Switzerland,3
+2010,Tunisia,3
+2010,Vietnam,3
+2010,Ireland,2
+2010,Israel,2
+2010,Oman,2
+2010,Peru,2
+2010,Portugal,2
+2010,Romania,2
+2010,Ukraine,2
+2010,Algeria,1
+2010,Argentina,1
+2010,Belarus,1
+2010,Cameroon,1
+2010,Croatia,1
+2010,Ethiopia,1
+2010,Guyana,1
+2010,Kazakhstan,1
+2010,Kenya,1
+2010,Lebanon,1
+2010,Libya,1
+2010,Lithuania,1
+2010,Luxembourg,1
+2010,Montenegro,1
+2010,Morocco,1
+2010,Myanmar (formerly Burma),1
+2010,North Macedonia (formerly Macedonia),1
+2010,Philippines,1
+2010,Rwanda,1
+2010,Slovakia,1
+2010,Venezuela,1
+2011,China,4100
+2011,United States,179
+2011,Germany,137
+2011,United Kingdom,91
+2011,India,74
+2011,Japan,68
+2011,South Korea,48
+2011,Taiwan,48
+2011,Canada,43
+2011,Australia,37
+2011,Iran,37
+2011,Unknown,34
+2011,Netherlands,27
+2011,Italy,25
+2011,France,24
+2011,Spain,23
+2011,Brazil,22
+2011,Egypt,14
+2011,Malaysia,12
+2011,Turkey,12
+2011,Pakistan,10
+2011,Sweden,8
+2011,Singapore,7
+2011,Switzerland,7
+2011,Austria,6
+2011,Belgium,6
+2011,Denmark,6
+2011,Hong Kong,6
+2011,Israel,6
+2011,South Africa,6
+2011,Mexico,5
+2011,Romania,5
+2011,Greece,4
+2011,Nigeria,4
+2011,Russia,4
+2011,Tunisia,4
+2011,Argentina,3
+2011,Cameroon,3
+2011,Finland,3
+2011,Iraq,3
+2011,Ireland,3
+2011,New Zealand,3
+2011,Algeria,2
+2011,Indonesia,2
+2011,Jordan,2
+2011,Philippines,2
+2011,Poland,2
+2011,Qatar,2
+2011,Saudi Arabia,2
+2011,Serbia,2
+2011,Thailand,2
+2011,Uganda,2
+2011,United Arab Emirates,2
+2011,Vietnam,2
+2011,Azerbaijan,1
+2011,Bangladesh,1
+2011,Benin,1
+2011,Botswana,1
+2011,Cambodia,1
+2011,Croatia,1
+2011,Gabon,1
+2011,Kuwait,1
+2011,Latvia,1
+2011,Lebanon,1
+2011,Luxembourg,1
+2011,Mongolia,1
+2011,Morocco,1
+2011,Myanmar (formerly Burma),1
+2011,Nepal,1
+2011,Norway,1
+2011,Oman,1
+2011,Palestine,1
+2011,Portugal,1
+2011,Slovenia,1
+2011,Sri Lanka,1
+2011,Togo,1
+2012,China,281
+2012,United States,186
+2012,Japan,102
+2012,India,83
+2012,South Korea,67
+2012,Germany,60
+2012,United Kingdom,55
+2012,Iran,48
+2012,Netherlands,48
+2012,Malaysia,46
+2012,Italy,33
+2012,Canada,32
+2012,Turkey,28
+2012,France,25
+2012,Spain,25
+2012,Unknown,22
+2012,Australia,21
+2012,Egypt,13
+2012,Romania,12
+2012,Taiwan,12
+2012,Brazil,11
+2012,Saudi Arabia,9
+2012,Singapore,9
+2012,Sweden,9
+2012,Austria,8
+2012,Pakistan,8
+2012,Switzerland,8
+2012,Greece,6
+2012,Tunisia,6
+2012,Israel,5
+2012,Poland,5
+2012,Algeria,4
+2012,Denmark,4
+2012,Hungary,4
+2012,Nigeria,4
+2012,Serbia,4
+2012,Bangladesh,3
+2012,Morocco,3
+2012,Norway,3
+2012,United Arab Emirates,3
+2012,Finland,2
+2012,Indonesia,2
+2012,Lithuania,2
+2012,Mexico,2
+2012,New Zealand,2
+2012,Portugal,2
+2012,Slovakia,2
+2012,Thailand,2
+2012,Argentina,1
+2012,Botswana,1
+2012,Croatia,1
+2012,Cuba,1
+2012,Cyprus,1
+2012,Estonia,1
+2012,Fiji,1
+2012,Georgia,1
+2012,Ghana,1
+2012,Hong Kong,1
+2012,Ireland,1
+2012,Jordan,1
+2012,Kazakhstan,1
+2012,Lebanon,1
+2012,Nepal,1
+2012,Palestine,1
+2012,Peru,1
+2012,Puerto Rico,1
+2012,Qatar,1
+2012,Republic of the Congo (Congo-Brazzaville),1
+2012,Russia,1
+2012,South Africa,1
+2012,Vietnam,1
+2012,Zimbabwe,1
+2013,China,417
+2013,United States,213
+2013,Japan,170
+2013,India,110
+2013,United Kingdom,74
+2013,Iran,63
+2013,South Korea,55
+2013,Germany,45
+2013,Netherlands,36
+2013,France,30
+2013,Unknown,30
+2013,Italy,28
+2013,Taiwan,27
+2013,Canada,26
+2013,Spain,26
+2013,Brazil,25
+2013,Saudi Arabia,24
+2013,Turkey,22
+2013,Australia,21
+2013,Egypt,19
+2013,Sweden,16
+2013,Switzerland,14
+2013,Malaysia,13
+2013,Singapore,13
+2013,Belgium,11
+2013,Portugal,11
+2013,Czech Republic,10
+2013,Greece,10
+2013,South Africa,9
+2013,Thailand,8
+2013,Pakistan,7
+2013,Romania,7
+2013,Bahrain,6
+2013,Lebanon,6
+2013,Colombia,5
+2013,Denmark,5
+2013,Poland,5
+2013,Serbia,5
+2013,New Zealand,4
+2013,Argentina,3
+2013,Austria,3
+2013,Chile,3
+2013,Finland,3
+2013,Ireland,3
+2013,Mexico,3
+2013,Morocco,3
+2013,Norway,3
+2013,Russia,3
+2013,Tunisia,3
+2013,Azerbaijan,2
+2013,Bangladesh,2
+2013,Croatia,2
+2013,Indonesia,2
+2013,Kosovo,2
+2013,Nigeria,2
+2013,Vietnam,2
+2013,Albania,1
+2013,Armenia,1
+2013,Belize,1
+2013,Ethiopia,1
+2013,Georgia,1
+2013,Iceland,1
+2013,Iraq,1
+2013,Israel,1
+2013,Jordan,1
+2013,Kazakhstan,1
+2013,Kuwait,1
+2013,Latvia,1
+2013,Libya,1
+2013,Lithuania,1
+2013,Nepal,1
+2013,Slovakia,1
+2013,Slovenia,1
+2013,Sri Lanka,1
+2013,Uganda,1
+2013,United Arab Emirates,1
+2014,United States,229
+2014,China,164
+2014,Germany,105
+2014,India,87
+2014,Japan,68
+2014,Taiwan,68
+2014,United Kingdom,65
+2014,Italy,54
+2014,Iran,40
+2014,South Korea,39
+2014,Canada,36
+2014,Unknown,28
+2014,Netherlands,27
+2014,France,26
+2014,Australia,23
+2014,Turkey,18
+2014,Belgium,17
+2014,Egypt,17
+2014,Sweden,16
+2014,Denmark,14
+2014,Brazil,13
+2014,Malaysia,13
+2014,Saudi Arabia,13
+2014,Spain,12
+2014,Switzerland,11
+2014,Czech Republic,10
+2014,Ireland,9
+2014,Greece,8
+2014,Nigeria,8
+2014,Portugal,8
+2014,Tunisia,8
+2014,Algeria,7
+2014,Poland,7
+2014,Romania,7
+2014,Singapore,7
+2014,Thailand,7
+2014,New Zealand,6
+2014,South Africa,6
+2014,Pakistan,5
+2014,Qatar,5
+2014,Hong Kong,4
+2014,Israel,4
+2014,Mexico,4
+2014,Morocco,4
+2014,Réunion Island,4
+2014,Serbia,4
+2014,Sudan,4
+2014,Bulgaria,3
+2014,Jordan,3
+2014,Oman,3
+2014,Peru,3
+2014,Azerbaijan,2
+2014,Bangladesh,2
+2014,Cameroon,2
+2014,Cyprus,2
+2014,Finland,2
+2014,Kenya,2
+2014,Nepal,2
+2014,Norway,2
+2014,Republic of the Congo (Congo-Brazzaville),2
+2014,Russia,2
+2014,Slovakia,2
+2014,Tanzania,2
+2014,Uganda,2
+2014,Albania,1
+2014,Anguilla,1
+2014,Argentina,1
+2014,Austria,1
+2014,Burkina Faso,1
+2014,Costa Rica,1
+2014,Croatia,1
+2014,Ecuador,1
+2014,Georgia,1
+2014,Iraq,1
+2014,Lebanon,1
+2014,Libya,1
+2014,Luxembourg,1
+2014,Mauritius,1
+2014,Myanmar (formerly Burma),1
+2014,Ukraine,1
+2014,Uruguay,1
+2014,Venezuela,1
+2014,Vietnam,1
+2014,Yemen,1
+2015,China,386
+2015,United States,356
+2015,United Kingdom,113
+2015,India,110
+2015,Unknown,98
+2015,Iran,70
+2015,Germany,57
+2015,Japan,57
+2015,South Korea,52
+2015,Italy,43
+2015,Canada,39
+2015,Australia,38
+2015,France,32
+2015,Netherlands,27
+2015,Pakistan,25
+2015,Turkey,25
+2015,Egypt,23
+2015,Spain,19
+2015,Denmark,16
+2015,Singapore,15
+2015,Taiwan,14
+2015,Saudi Arabia,13
+2015,Thailand,13
+2015,Algeria,12
+2015,Brazil,12
+2015,Malaysia,12
+2015,Switzerland,12
+2015,Sweden,11
+2015,Serbia,10
+2015,South Africa,10
+2015,Poland,9
+2015,Romania,8
+2015,Austria,7
+2015,Belgium,7
+2015,Russia,7
+2015,Czech Republic,6
+2015,Israel,6
+2015,Finland,5
+2015,Nigeria,5
+2015,Greece,4
+2015,Ireland,4
+2015,Norway,4
+2015,Portugal,4
+2015,Qatar,4
+2015,Bangladesh,3
+2015,Chile,3
+2015,Hong Kong,3
+2015,Mexico,3
+2015,Morocco,3
+2015,Tunisia,3
+2015,United Arab Emirates,3
+2015,Vietnam,3
+2015,Colombia,2
+2015,Croatia,2
+2015,Iceland,2
+2015,Kenya,2
+2015,Kuwait,2
+2015,Lebanon,2
+2015,Luxembourg,2
+2015,Slovakia,2
+2015,Slovenia,2
+2015,Uzbekistan,2
+2015,Argentina,1
+2015,Azerbaijan,1
+2015,Bahrain,1
+2015,Belarus,1
+2015,Bosnia & Herzegovina,1
+2015,Georgia,1
+2015,Guatemala,1
+2015,Jordan,1
+2015,Kazakhstan,1
+2015,Nepal,1
+2015,New Zealand,1
+2015,Philippines,1
+2015,Tajikistan,1
+2015,Ukraine,1
+2016,China,402
+2016,United States,328
+2016,India,151
+2016,Iran,127
+2016,United Kingdom,99
+2016,Japan,69
+2016,Germany,58
+2016,Australia,57
+2016,Canada,53
+2016,Unknown,47
+2016,South Korea,44
+2016,Italy,40
+2016,Brazil,38
+2016,Singapore,37
+2016,Spain,32
+2016,Taiwan,32
+2016,Egypt,26
+2016,France,26
+2016,Turkey,24
+2016,Saudi Arabia,22
+2016,Romania,20
+2016,Pakistan,19
+2016,Malaysia,16
+2016,Netherlands,16
+2016,Nigeria,14
+2016,Poland,13
+2016,Serbia,13
+2016,Greece,12
+2016,Switzerland,12
+2016,Finland,11
+2016,Ireland,11
+2016,South Africa,10
+2016,Sweden,10
+2016,Portugal,9
+2016,Russia,9
+2016,Thailand,9
+2016,Bahrain,8
+2016,Hong Kong,8
+2016,Indonesia,7
+2016,New Zealand,7
+2016,Czech Republic,6
+2016,Denmark,6
+2016,Israel,6
+2016,Austria,5
+2016,Hungary,4
+2016,Norway,4
+2016,Sri Lanka,4
+2016,Algeria,3
+2016,Argentina,3
+2016,Bangladesh,3
+2016,Belgium,3
+2016,Chile,3
+2016,Croatia,3
+2016,Macau,3
+2016,Mexico,3
+2016,Morocco,3
+2016,Qatar,3
+2016,Tunisia,3
+2016,Albania,2
+2016,Cyprus,2
+2016,Ethiopia,2
+2016,Ghana,2
+2016,Grenada,2
+2016,Jordan,2
+2016,Lebanon,2
+2016,Nepal,2
+2016,Oman,2
+2016,Senegal,2
+2016,Slovenia,2
+2016,United Arab Emirates,2
+2016,Armenia,1
+2016,Bermuda,1
+2016,Cambodia,1
+2016,Cameroon,1
+2016,Cayman Islands,1
+2016,Central African Republic,1
+2016,Colombia,1
+2016,French Polynesia,1
+2016,Iraq,1
+2016,Kazakhstan,1
+2016,Kenya,1
+2016,Kosovo,1
+2016,Kuwait,1
+2016,Malta,1
+2016,Montenegro,1
+2016,Myanmar (formerly Burma),1
+2016,North Macedonia (formerly Macedonia),1
+2016,Philippines,1
+2016,Syria,1
+2016,Venezuela,1
+2016,Vietnam,1
+2017,China,414
+2017,United States,295
+2017,Russia,229
+2017,India,108
+2017,South Korea,69
+2017,United Kingdom,69
+2017,Iran,68
+2017,Unknown,66
+2017,Japan,60
+2017,Italy,59
+2017,Germany,42
+2017,Taiwan,34
+2017,Canada,33
+2017,Romania,31
+2017,Australia,30
+2017,France,28
+2017,Turkey,25
+2017,Spain,24
+2017,Saudi Arabia,21
+2017,Netherlands,19
+2017,Brazil,16
+2017,Kazakhstan,16
+2017,Malaysia,16
+2017,Sweden,16
+2017,Pakistan,15
+2017,Egypt,14
+2017,Israel,14
+2017,Belgium,12
+2017,Switzerland,12
+2017,Iraq,9
+2017,Indonesia,8
+2017,Algeria,7
+2017,Argentina,7
+2017,Serbia,7
+2017,Tunisia,7
+2017,Denmark,6
+2017,Finland,6
+2017,Ireland,6
+2017,Mexico,6
+2017,Nepal,6
+2017,Singapore,6
+2017,Greece,5
+2017,Hong Kong,5
+2017,New Zealand,5
+2017,Nigeria,5
+2017,Norway,5
+2017,Poland,5
+2017,South Africa,5
+2017,Oman,4
+2017,Slovakia,4
+2017,Belarus,3
+2017,Chile,3
+2017,Colombia,3
+2017,Ethiopia,3
+2017,Portugal,3
+2017,Thailand,3
+2017,United Arab Emirates,3
+2017,Armenia,2
+2017,Austria,2
+2017,Hungary,2
+2017,Libya,2
+2017,Venezuela,2
+2017,Vietnam,2
+2017,Aruba,1
+2017,Azerbaijan,1
+2017,Bangladesh,1
+2017,Bosnia & Herzegovina,1
+2017,Botswana,1
+2017,Cuba,1
+2017,Cyprus,1
+2017,Estonia,1
+2017,Eswatini (formerly Swaziland),1
+2017,Ghana,1
+2017,Jordan,1
+2017,Kenya,1
+2017,Latvia,1
+2017,Lebanon,1
+2017,Morocco,1
+2017,Sri Lanka,1
+2017,Tanzania,1
+2017,Ukraine,1
+2018,Russia,467
+2018,China,393
+2018,United States,331
+2018,Malaysia,206
+2018,India,184
+2018,Unknown,152
+2018,Japan,114
+2018,Iran,113
+2018,Italy,95
+2018,United Kingdom,95
+2018,France,55
+2018,South Korea,55
+2018,Indonesia,54
+2018,Spain,46
+2018,Germany,45
+2018,Canada,35
+2018,Romania,34
+2018,Saudi Arabia,27
+2018,Brazil,24
+2018,Australia,22
+2018,Turkey,21
+2018,Egypt,20
+2018,Pakistan,20
+2018,Algeria,19
+2018,Kazakhstan,19
+2018,Netherlands,19
+2018,Sweden,19
+2018,Thailand,19
+2018,Iraq,17
+2018,Taiwan,16
+2018,Poland,14
+2018,Serbia,14
+2018,South Africa,14
+2018,Switzerland,11
+2018,Tunisia,11
+2018,Israel,10
+2018,Norway,10
+2018,Denmark,9
+2018,Ireland,9
+2018,Greece,8
+2018,Singapore,8
+2018,Belgium,7
+2018,Colombia,7
+2018,Mexico,7
+2018,Hong Kong,6
+2018,Portugal,6
+2018,Bangladesh,5
+2018,Czech Republic,5
+2018,Kuwait,5
+2018,New Zealand,5
+2018,Nigeria,5
+2018,Lebanon,4
+2018,United Arab Emirates,4
+2018,Uzbekistan,4
+2018,Argentina,3
+2018,Belarus,3
+2018,Ethiopia,3
+2018,Jordan,3
+2018,Tajikistan,3
+2018,Austria,2
+2018,Azerbaijan,2
+2018,Bulgaria,2
+2018,Cameroon,2
+2018,Chile,2
+2018,Cuba,2
+2018,Cyprus,2
+2018,Georgia,2
+2018,Hungary,2
+2018,Kenya,2
+2018,Nepal,2
+2018,Vietnam,2
+2018,Armenia,1
+2018,Aruba,1
+2018,Comoros,1
+2018,Croatia,1
+2018,Finland,1
+2018,Ghana,1
+2018,Iceland,1
+2018,Kyrgyzstan,1
+2018,Latvia,1
+2018,Moldova,1
+2018,Morocco,1
+2018,Myanmar (formerly Burma),1
+2018,North Korea,1
+2018,Oman,1
+2018,Philippines,1
+2018,Qatar,1
+2018,Slovakia,1
+2018,Sri Lanka,1
+2018,Syria,1
+2018,Uganda,1
+2018,Ukraine,1
+2019,Russia,1109
+2019,China,537
+2019,United States,320
+2019,India,160
+2019,Japan,119
+2019,Iran,114
+2019,United Kingdom,93
+2019,Italy,70
+2019,Canada,51
+2019,South Korea,48
+2019,Germany,44
+2019,Tajikistan,42
+2019,Pakistan,41
+2019,France,39
+2019,Australia,36
+2019,Unknown,36
+2019,Spain,32
+2019,Saudi Arabia,30
+2019,Turkey,24
+2019,Egypt,23
+2019,Sweden,20
+2019,Netherlands,19
+2019,Switzerland,18
+2019,Brazil,17
+2019,Malaysia,17
+2019,Bangladesh,16
+2019,Israel,16
+2019,Croatia,15
+2019,Denmark,15
+2019,Kazakhstan,15
+2019,Serbia,14
+2019,Taiwan,14
+2019,Poland,13
+2019,Greece,12
+2019,Norway,12
+2019,Mexico,11
+2019,Portugal,10
+2019,Ukraine,10
+2019,South Africa,8
+2019,Indonesia,7
+2019,New Zealand,7
+2019,Singapore,7
+2019,Azerbaijan,6
+2019,Belgium,6
+2019,Romania,6
+2019,Tunisia,6
+2019,Argentina,5
+2019,Chile,5
+2019,Finland,5
+2019,Iraq,5
+2019,Nigeria,5
+2019,Venezuela,5
+2019,Vietnam,5
+2019,Austria,4
+2019,Colombia,4
+2019,Czech Republic,4
+2019,Ethiopia,4
+2019,Ghana,4
+2019,Hong Kong,4
+2019,Qatar,4
+2019,Ireland,3
+2019,Jordan,3
+2019,Morocco,3
+2019,Uzbekistan,3
+2019,Bahrain,2
+2019,Belarus,2
+2019,Botswana,2
+2019,Democratic Republic of the Congo,2
+2019,Kuwait,2
+2019,Nepal,2
+2019,Thailand,2
+2019,United Arab Emirates,2
+2019,Algeria,1
+2019,Armenia,1
+2019,Barbados,1
+2019,Bosnia & Herzegovina,1
+2019,Bulgaria,1
+2019,Cameroon,1
+2019,Central African Republic,1
+2019,Cyprus,1
+2019,Ecuador,1
+2019,Grenada,1
+2019,Guatemala,1
+2019,Hungary,1
+2019,Iceland,1
+2019,Kenya,1
+2019,Kosovo,1
+2019,Kyrgyzstan,1
+2019,Laos,1
+2019,Latvia,1
+2019,Lithuania,1
+2019,Madagascar,1
+2019,Malawi,1
+2019,Malta,1
+2019,Moldova,1
+2019,Montenegro,1
+2019,North Korea,1
+2019,North Macedonia (formerly Macedonia),1
+2019,Philippines,1
+2019,Republic of the Congo (Congo-Brazzaville),1
+2019,Slovakia,1
+2019,Sri Lanka,1
+2019,Syria,1
+2019,Tanzania,1
+2019,Trinidad & Tobago,1
+2019,Uganda,1
+2019,Yemen,1
+2020,China,1149
+2020,United States,466
+2020,Russia,465
+2020,India,202
+2020,Germany,104
+2020,United Kingdom,101
+2020,Iran,99
+2020,Japan,93
+2020,Unknown,84
+2020,South Korea,69
+2020,France,67
+2020,Canada,55
+2020,Italy,54
+2020,Spain,50
+2020,Netherlands,46
+2020,Brazil,44
+2020,Pakistan,43
+2020,Greece,40
+2020,Australia,39
+2020,Saudi Arabia,36
+2020,Turkey,35
+2020,Egypt,28
+2020,Colombia,27
+2020,Malaysia,24
+2020,Switzerland,22
+2020,Sweden,18
+2020,Taiwan,18
+2020,Singapore,17
+2020,Belgium,15
+2020,Peru,15
+2020,Denmark,13
+2020,Hong Kong,13
+2020,Indonesia,13
+2020,Serbia,13
+2020,Vietnam,13
+2020,Poland,11
+2020,Thailand,11
+2020,Bangladesh,10
+2020,Nigeria,10
+2020,Portugal,10
+2020,South Africa,10
+2020,Israel,9
+2020,New Zealand,9
+2020,Norway,9
+2020,Tunisia,9
+2020,Honduras,8
+2020,Argentina,7
+2020,Czech Republic,7
+2020,Mexico,7
+2020,Philippines,7
+2020,Ethiopia,6
+2020,Iraq,6
+2020,Jordan,6
+2020,Kazakhstan,6
+2020,United Arab Emirates,6
+2020,Austria,5
+2020,Finland,5
+2020,Romania,5
+2020,Algeria,4
+2020,Croatia,4
+2020,Ireland,4
+2020,Nepal,4
+2020,Armenia,3
+2020,Azerbaijan,3
+2020,Hungary,3
+2020,Lebanon,3
+2020,Malta,3
+2020,Morocco,3
+2020,Oman,3
+2020,Tajikistan,3
+2020,Ukraine,3
+2020,Uzbekistan,3
+2020,Bahrain,2
+2020,Bulgaria,2
+2020,Chile,2
+2020,Democratic Republic of the Congo,2
+2020,Ghana,2
+2020,Kenya,2
+2020,Lithuania,2
+2020,Luxembourg,2
+2020,Qatar,2
+2020,Slovakia,2
+2020,Sri Lanka,2
+2020,Sudan,2
+2020,Uruguay,2
+2020,Belarus,1
+2020,Bermuda,1
+2020,Bosnia & Herzegovina,1
+2020,Botswana,1
+2020,Cameroon,1
+2020,Costa Rica,1
+2020,Dominican Republic,1
+2020,East Timor,1
+2020,Ecuador,1
+2020,Estonia,1
+2020,Gaza Strip,1
+2020,Jamaica,1
+2020,Kyrgyzstan,1
+2020,Libya,1
+2020,Moldova,1
+2020,Montenegro,1
+2020,Mozambique,1
+2020,Palestine,1
+2020,Senegal,1
+2020,Venezuela,1
+2021,China,2370
+2021,United States,374
+2021,India,240
+2021,Russia,171
+2021,Iran,107
+2021,United Kingdom,101
+2021,Germany,89
+2021,Unknown,73
+2021,Australia,66
+2021,Japan,63
+2021,Italy,59
+2021,South Korea,53
+2021,Canada,49
+2021,France,47
+2021,Pakistan,47
+2021,Saudi Arabia,44
+2021,Turkey,42
+2021,Egypt,34
+2021,Spain,34
+2021,Taiwan,33
+2021,Malta,32
+2021,Netherlands,29
+2021,Philippines,21
+2021,Malaysia,20
+2021,Switzerland,18
+2021,Sweden,17
+2021,Belgium,15
+2021,South Africa,15
+2021,Indonesia,14
+2021,Brazil,13
+2021,Colombia,13
+2021,Iraq,13
+2021,Poland,13
+2021,Mexico,12
+2021,Vietnam,12
+2021,Portugal,11
+2021,Ethiopia,10
+2021,Honduras,10
+2021,Argentina,9
+2021,Greece,9
+2021,Kyrgyzstan,9
+2021,Singapore,9
+2021,Serbia,8
+2021,Uzbekistan,8
+2021,Austria,7
+2021,Finland,7
+2021,Ireland,7
+2021,New Zealand,7
+2021,Nigeria,7
+2021,Norway,7
+2021,Bangladesh,6
+2021,Czech Republic,6
+2021,Hong Kong,6
+2021,Sri Lanka,6
+2021,Cyprus,5
+2021,Kazakhstan,5
+2021,Kenya,5
+2021,Morocco,5
+2021,Romania,5
+2021,Thailand,5
+2021,Tunisia,5
+2021,Ukraine,5
+2021,Denmark,4
+2021,Israel,4
+2021,Jordan,4
+2021,Kuwait,4
+2021,Algeria,3
+2021,Chile,3
+2021,Ghana,3
+2021,Panama,3
+2021,Qatar,3
+2021,United Arab Emirates,3
+2021,Cameroon,2
+2021,Croatia,2
+2021,Ecuador,2
+2021,Estonia,2
+2021,Macau,2
+2021,Peru,2
+2021,Slovakia,2
+2021,Slovenia,2
+2021,Venezuela,2
+2021,Zimbabwe,2
+2021,Albania,1
+2021,Azerbaijan,1
+2021,Bahrain,1
+2021,Bolivia,1
+2021,Bosnia & Herzegovina,1
+2021,Brunei (Brunei Darussalam),1
+2021,Bulgaria,1
+2021,Burundi,1
+2021,Cambodia,1
+2021,Cuba,1
+2021,Eswatini (formerly Swaziland),1
+2021,Hungary,1
+2021,Iceland,1
+2021,Latvia,1
+2021,Lebanon,1
+2021,Luxembourg,1
+2021,Nepal,1
+2021,North Korea,1
+2021,Oman,1
+2021,Paraguay,1
+2021,Senegal,1
+2021,Sudan,1
+2021,Trinidad & Tobago,1
+2021,Uganda,1
+2021,Uruguay,1
+2021,Yemen,1
+2022,China,3112
+2022,India,1173
+2022,United States,406
+2022,Saudi Arabia,227
+2022,Japan,173
+2022,Pakistan,163
+2022,Iran,143
+2022,Egypt,113
+2022,Russia,88
+2022,Malaysia,79
+2022,United Kingdom,78
+2022,South Korea,72
+2022,Unknown,69
+2022,Canada,60
+2022,Italy,60
+2022,Germany,53
+2022,Australia,51
+2022,Turkey,48
+2022,Iraq,47
+2022,France,35
+2022,Kazakhstan,34
+2022,Taiwan,31
+2022,United Arab Emirates,29
+2022,Spain,28
+2022,Brazil,26
+2022,Czech Republic,23
+2022,Poland,22
+2022,Portugal,20
+2022,Vietnam,19
+2022,Ethiopia,17
+2022,Indonesia,17
+2022,Oman,17
+2022,Colombia,15
+2022,Bangladesh,14
+2022,Netherlands,14
+2022,Thailand,14
+2022,Sweden,13
+2022,Greece,12
+2022,South Africa,12
+2022,Switzerland,12
+2022,Romania,11
+2022,Belgium,10
+2022,Finland,10
+2022,Mexico,10
+2022,Slovakia,10
+2022,Kyrgyzstan,9
+2022,Norway,9
+2022,Philippines,9
+2022,Hong Kong,8
+2022,Jordan,8
+2022,Singapore,8
+2022,Ireland,7
+2022,Israel,7
+2022,Morocco,7
+2022,New Zealand,7
+2022,Nigeria,7
+2022,Algeria,6
+2022,Austria,6
+2022,Ghana,6
+2022,Hungary,6
+2022,Qatar,6
+2022,Ukraine,6
+2022,Uzbekistan,6
+2022,Cyprus,5
+2022,Denmark,5
+2022,Ecuador,5
+2022,Nepal,5
+2022,Serbia,5
+2022,Aruba,4
+2022,Azerbaijan,4
+2022,Belarus,4
+2022,Georgia,4
+2022,Lebanon,4
+2022,Sudan,4
+2022,Tunisia,4
+2022,Bosnia & Herzegovina,3
+2022,Botswana,3
+2022,Chile,3
+2022,Grenada,3
+2022,Kuwait,3
+2022,Macau,3
+2022,Mongolia,3
+2022,Cambodia,2
+2022,Cameroon,2
+2022,Gambia,2
+2022,Libya,2
+2022,Madagascar,2
+2022,Peru,2
+2022,Samoa,2
+2022,Senegal,2
+2022,Trinidad & Tobago,2
+2022,U,2
+2022,Afghanistan,1
+2022,Angola,1
+2022,Anguilla,1
+2022,Argentina,1
+2022,Bahrain,1
+2022,Belize,1
+2022,Benin,1
+2022,Bulgaria,1
+2022,Burkina Faso,1
+2022,Chad,1
+2022,Cook Islands,1
+2022,Croatia,1
+2022,Democratic Republic of the Congo,1
+2022,Dominica,1
+2022,Estonia,1
+2022,Gabon,1
+2022,Guatemala,1
+2022,Honduras,1
+2022,Iceland,1
+2022,Kenya,1
+2022,Latvia,1
+2022,Lesotho,1
+2022,Liberia,1
+2022,Mali,1
+2022,Mozambique,1
+2022,Myanmar (formerly Burma),1
+2022,Namibia,1
+2022,Niger,1
+2022,Palestine,1
+2022,Papua New Guinea,1
+2022,Slovenia,1
+2022,Sri Lanka,1
+2022,Tajikistan,1
+2022,Togo,1
+2022,Turkmenistan,1
+2022,Uganda,1
+2022,Yemen,1
+2022,Zambia,1
+2022,Zimbabwe,1
+2023,China,10697
+2023,India,886
+2023,Saudi Arabia,638
+2023,United States,507
+2023,Pakistan,355
+2023,Ethiopia,342
+2023,South Korea,311
+2023,Egypt,237
+2023,Iran,205
+2023,United Kingdom,178
+2023,Malaysia,160
+2023,Iraq,123
+2023,Germany,103
+2023,Australia,102
+2023,Bangladesh,91
+2023,Turkey,90
+2023,Russia,89
+2023,Canada,78
+2023,Taiwan,78
+2023,Thailand,78
+2023,Japan,76
+2023,Italy,63
+2023,Jordan,62
+2023,Spain,59
+2023,Philippines,53
+2023,Vietnam,48
+2023,France,43
+2023,Ghana,42
+2023,United Arab Emirates,38
+2023,Yemen,35
+2023,Kazakhstan,33
+2023,Norway,33
+2023,Indonesia,32
+2023,Nepal,31
+2023,Tunisia,27
+2023,Singapore,26
+2023,Sudan,26
+2023,Brazil,25
+2023,Afghanistan,23
+2023,Oman,22
+2023,Kyrgyzstan,21
+2023,Netherlands,20
+2023,South Africa,19
+2023,Unknown,19
+2023,Burundi,18
+2023,Ukraine,18
+2023,Belgium,17
+2023,Ireland,17
+2023,Mexico,17
+2023,Sweden,16
+2023,Denmark,15
+2023,Nigeria,14
+2023,Colombia,13
+2023,Greece,13
+2023,Kuwait,13
+2023,Serbia,13
+2023,Poland,12
+2023,Uzbekistan,12
+2023,Switzerland,11
+2023,Czech Republic,10
+2023,Argentina,9
+2023,Brunei (Brunei Darussalam),9
+2023,Qatar,9
+2023,Bahrain,8
+2023,Peru,8
+2023,Tanzania,8
+2023,Algeria,7
+2023,Austria,7
+2023,Finland,7
+2023,Hong Kong,7
+2023,Romania,7
+2023,Rwanda,7
+2023,Chile,6
+2023,Hungary,6
+2023,Portugal,6
+2023,Belarus,5
+2023,Georgia,5
+2023,Kenya,5
+2023,Lebanon,5
+2023,New Zealand,5
+2023,Palestine,5
+2023,Ecuador,4
+2023,Israel,4
+2023,Macau,4
+2023,Maldives,4
+2023,Papua New Guinea,4
+2023,Benin,3
+2023,Bulgaria,3
+2023,Cyprus,3
+2023,Libya,3
+2023,Mongolia,3
+2023,Montenegro,3
+2023,Morocco,3
+2023,Slovakia,3
+2023,Trinidad & Tobago,3
+2023,Azerbaijan,2
+2023,Botswana,2
+2023,Cameroon,2
+2023,Kosovo,2
+2023,Lithuania,2
+2023,Malawi,2
+2023,Myanmar (formerly Burma),2
+2023,Niger,2
+2023,Senegal,2
+2023,Slovenia,2
+2023,Sri Lanka,2
+2023,Syria,2
+2023,Zambia,2
+2023,Angola,1
+2023,Bolivia,1
+2023,Bosnia & Herzegovina,1
+2023,Cambodia,1
+2023,Chad,1
+2023,Cote d'Ivoire,1
+2023,Croatia,1
+2023,Cuba,1
+2023,Democratic Republic of the Congo,1
+2023,Estonia,1
+2023,Faroe Islands,1
+2023,Honduras,1
+2023,Iceland,1
+2023,Lesotho,1
+2023,Luxembourg,1
+2023,North Macedonia (formerly Macedonia),1
+2023,Panama,1
+2023,Republic of the Congo (Congo-Brazzaville),1
+2023,Sint Maarten,1
+2023,Somalia,1
+2023,St. Kitts & Nevis,1
+2024,China,3860
+2024,India,992
+2024,United States,472
+2024,Saudi Arabia,463
+2024,Pakistan,304
+2024,Iran,266
+2024,Egypt,225
+2024,Turkey,141
+2024,United Kingdom,138
+2024,South Korea,135
+2024,Japan,120
+2024,Italy,119
+2024,Spain,115
+2024,Malaysia,114
+2024,Germany,104
+2024,Iraq,102
+2024,Ethiopia,88
+2024,Australia,78
+2024,France,75
+2024,Taiwan,73
+2024,Brazil,69
+2024,Bangladesh,67
+2024,Canada,62
+2024,Russia,60
+2024,Vietnam,57
+2024,Thailand,50
+2024,United Arab Emirates,40
+2024,Poland,39
+2024,Ghana,30
+2024,Indonesia,30
+2024,Jordan,30
+2024,Sweden,30
+2024,Kazakhstan,28
+2024,Switzerland,26
+2024,South Africa,25
+2024,Nigeria,24
+2024,Unknown,23
+2024,Netherlands,22
+2024,Tunisia,22
+2024,Oman,20
+2024,Bahrain,18
+2024,Norway,18
+2024,Denmark,17
+2024,Mexico,17
+2024,Hong Kong,15
+2024,Portugal,15
+2024,Finland,14
+2024,Philippines,14
+2024,Morocco,13
+2024,Peru,13
+2024,Singapore,13
+2024,Uzbekistan,13
+2024,Yemen,13
+2024,Afghanistan,12
+2024,Belgium,12
+2024,Chile,12
+2024,Czech Republic,12
+2024,Hungary,12
+2024,Ukraine,12
+2024,Israel,11
+2024,Ecuador,10
+2024,Greece,10
+2024,Lebanon,10
+2024,Algeria,9
+2024,Kuwait,9
+2024,Nepal,9
+2024,Sudan,9
+2024,Argentina,8
+2024,Austria,8
+2024,Gambia,8
+2024,Qatar,8
+2024,Colombia,7
+2024,New Zealand,7
+2024,Serbia,7
+2024,Azerbaijan,6
+2024,Ireland,6
+2024,Slovakia,6
+2024,Belarus,5
+2024,Georgia,5
+2024,Lithuania,5
+2024,Romania,5
+2024,Brunei (Brunei Darussalam),4
+2024,Cameroon,4
+2024,Croatia,4
+2024,Kenya,4
+2024,Sri Lanka,4
+2024,Albania,3
+2024,Armenia,3
+2024,Cyprus,3
+2024,Eswatini (formerly Swaziland),3
+2024,Macau,3
+2024,Senegal,3
+2024,Tanzania,3
+2024,Zambia,3
+2024,Chad,2
+2024,Estonia,2
+2024,French Polynesia,2
+2024,Kyrgyzstan,2
+2024,Laos,2
+2024,Mongolia,2
+2024,Bosnia & Herzegovina,1
+2024,Bulgaria,1
+2024,Burundi,1
+2024,Costa Rica,1
+2024,Democratic Republic of the Congo,1
+2024,Dominican Republic,1
+2024,El Salvador,1
+2024,Eritrea,1
+2024,French Guiana,1
+2024,Grenada,1
+2024,Guatemala,1
+2024,Haiti,1
+2024,Honduras,1
+2024,Libya,1
+2024,Mali,1
+2024,Malta,1
+2024,Myanmar (formerly Burma),1
+2024,North Macedonia (formerly Macedonia),1
+2024,Palestine,1
+2024,Slovenia,1
+2024,Syria,1
+2024,Zimbabwe,1
+2025,China,2634
+2025,India,1119
+2025,Saudi Arabia,532
+2025,Iraq,520
+2025,Russia,400
+2025,Pakistan,375
+2025,United States,371
+2025,Iran,308
+2025,Egypt,285
+2025,Uzbekistan,238
+2025,Malaysia,146
+2025,United Kingdom,133
+2025,South Korea,132
+2025,Turkey,122
+2025,Nigeria,99
+2025,Germany,85
+2025,Bangladesh,84
+2025,Australia,83
+2025,South Africa,83
+2025,Italy,79
+2025,Taiwan,76
+2025,Vietnam,75
+2025,Poland,71
+2025,France,68
+2025,Jordan,66
+2025,Canada,60
+2025,Thailand,57
+2025,Japan,51
+2025,United Arab Emirates,49
+2025,Indonesia,48
+2025,Ethiopia,45
+2025,Spain,45
+2025,Ukraine,45
+2025,Czech Republic,41
+2025,Azerbaijan,37
+2025,Kazakhstan,37
+2025,Brazil,35
+2025,Lebanon,32
+2025,Hungary,29
+2025,Romania,29
+2025,Mexico,25
+2025,Ireland,21
+2025,Oman,21
+2025,Sweden,21
+2025,Norway,20
+2025,Democratic Republic of the Congo,17
+2025,Cameroon,16
+2025,Ecuador,16
+2025,Greece,16
+2025,Hong Kong,16
+2025,Morocco,15
+2025,Tunisia,15
+2025,Israel,14
+2025,Singapore,14
+2025,Switzerland,14
+2025,Chile,13
+2025,Netherlands,13
+2025,Qatar,13
+2025,Belgium,12
+2025,Kenya,12
+2025,New Zealand,12
+2025,Slovakia,12
+2025,Algeria,10
+2025,Belarus,10
+2025,Kuwait,10
+2025,Unknown,10
+2025,Yemen,10
+2025,Georgia,9
+2025,Peru,9
+2025,Philippines,9
+2025,Austria,8
+2025,Colombia,8
+2025,Portugal,8
+2025,Sudan,8
+2025,Zambia,8
+2025,Argentina,7
+2025,Palestine,7
+2025,Denmark,6
+2025,Finland,6
+2025,Ghana,6
+2025,Kyrgyzstan,6
+2025,Libya,6
+2025,Lithuania,6
+2025,Serbia,6
+2025,Armenia,5
+2025,Botswana,5
+2025,Nepal,5
+2025,Albania,4
+2025,Cyprus,4
+2025,Gabon,4
+2025,Senegal,4
+2025,Sri Lanka,4
+2025,Tajikistan,4
+2025,Uganda,4
+2025,Bahrain,3
+2025,Bulgaria,3
+2025,Croatia,3
+2025,Cuba,3
+2025,Macau,3
+2025,Rwanda,3
+2025,Syria,3
+2025,Afghanistan,2
+2025,Mali,2
+2025,Malta,2
+2025,Somalia,2
+2025,Bosnia & Herzegovina,1
+2025,Brunei (Brunei Darussalam),1
+2025,Burkina Faso,1
+2025,Cayman Islands,1
+2025,Costa Rica,1
+2025,Cote d'Ivoire,1
+2025,Estonia,1
+2025,Fiji,1
+2025,Haiti,1
+2025,Honduras,1
+2025,Kosovo,1
+2025,Malawi,1
+2025,Moldova,1
+2025,Namibia,1
+2025,Niger,1
+2025,Saint Vincent & the Grenadines,1
+2025,Samoa,1
+2025,Sint Maarten,1
+2025,Slovenia,1
+2025,Tanzania,1
+2025,Trinidad & Tobago,1
+2026,China,1481
+2026,India,671
+2026,Saudi Arabia,363
+2026,United States,346
+2026,Pakistan,206
+2026,Egypt,201
+2026,Iran,133
+2026,Turkey,124
+2026,United Kingdom,106
+2026,Iraq,98
+2026,South Korea,96
+2026,Malaysia,90
+2026,Italy,84
+2026,Germany,80
+2026,France,65
+2026,Australia,61
+2026,Taiwan,57
+2026,Bangladesh,54
+2026,Vietnam,52
+2026,Poland,51
+2026,South Africa,50
+2026,Russia,44
+2026,Spain,42
+2026,Nigeria,40
+2026,Jordan,37
+2026,Canada,34
+2026,Ethiopia,34
+2026,Thailand,33
+2026,Japan,30
+2026,United Arab Emirates,30
+2026,Lebanon,27
+2026,Indonesia,26
+2026,Netherlands,26
+2026,Sweden,24
+2026,Brazil,23
+2026,Azerbaijan,22
+2026,Ireland,21
+2026,Romania,19
+2026,Switzerland,18
+2026,Philippines,17
+2026,Algeria,16
+2026,Hong Kong,16
+2026,Kazakhstan,15
+2026,Mexico,15
+2026,Oman,13
+2026,Chile,12
+2026,Czech Republic,12
+2026,Norway,12
+2026,Tunisia,12
+2026,Austria,10
+2026,Finland,10
+2026,Macau,10
+2026,Morocco,10
+2026,New Zealand,10
+2026,Portugal,10
+2026,Serbia,10
+2026,Ukraine,10
+2026,Belgium,9
+2026,Denmark,9
+2026,Hungary,9
+2026,Kuwait,9
+2026,Nepal,9
+2026,Singapore,9
+2026,Unknown,9
+2026,Slovakia,8
+2026,Tanzania,8
+2026,Yemen,8
+2026,Cameroon,7
+2026,Ghana,7
+2026,Greece,7
+2026,Palestine,7
+2026,Israel,6
+2026,Qatar,6
+2026,Colombia,5
+2026,Ecuador,5
+2026,Peru,5
+2026,Bahrain,4
+2026,Sri Lanka,4
+2026,Uzbekistan,4
+2026,Argentina,3
+2026,Armenia,3
+2026,Belarus,3
+2026,Cyprus,3
+2026,Estonia,3
+2026,Libya,3
+2026,Myanmar (formerly Burma),3
+2026,Senegal,3
+2026,Uganda,3
+2026,Afghanistan,2
+2026,Botswana,2
+2026,Bulgaria,2
+2026,Burkina Faso,2
+2026,Croatia,2
+2026,Gambia,2
+2026,Georgia,2
+2026,Kenya,2
+2026,Lithuania,2
+2026,Maldives,2
+2026,Mongolia,2
+2026,North Korea,2
+2026,Benin,1
+2026,Brunei (Brunei Darussalam),1
+2026,Democratic Republic of the Congo,1
+2026,Gabon,1
+2026,Guatemala,1
+2026,Guinea,1
+2026,Guyana,1
+2026,Iceland,1
+2026,Madagascar,1
+2026,Mali,1
+2026,Nicaragua,1
+2026,North Macedonia (formerly Macedonia),1
+2026,Sierra Leone,1
+2026,Slovenia,1
+2026,Somalia,1
+2026,Uruguay,1

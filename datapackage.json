@@ -1,0 +1,348 @@
+{
+  "name": "retractions",
+  "title": "Retracted Scientific Papers (Retraction Watch)",
+  "description": "Journals retracted a record 13,400 papers in 2023, almost 10,000 of them from one publisher, Hindawi, after it found papers produced by paper mills. Every retraction and expression of concern in the Retraction Watch database, about 75,000 notices, with retractions counted by year, author country, publisher and reason. From the Retraction Watch database, made public by Crossref, updated weekly.",
+  "status": "monitored",
+  "version": "2026.12.0",
+  "keywords": [
+    "retracted papers",
+    "retractions by year",
+    "Retraction Watch",
+    "scientific misconduct",
+    "paper mills",
+    "Hindawi retractions",
+    "research integrity",
+    "retractions by country",
+    "Crossref",
+    "academic fraud"
+  ],
+  "licenses": [
+    {
+      "name": "other-at",
+      "title": "No licence stated. Crossref acquired the Retraction Watch database in 2023 and has made it publicly available; credit Retraction Watch and Crossref.",
+      "path": "https://gitlab.com/crossref/retraction-watch-data"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Retraction Watch database, published by Crossref (CSV, updated every working day)",
+      "path": "https://gitlab.com/crossref/retraction-watch-data"
+    },
+    {
+      "title": "Retraction Watch database user guide",
+      "path": "https://retractionwatch.com/retraction-watch-database-user-guide/"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "weekly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 21,
+    "gate": {
+      "resources": {
+        "notices": {
+          "key": [
+            "record_id"
+          ],
+          "minRows": 70000
+        },
+        "notices-per-year": {
+          "key": [
+            "year"
+          ],
+          "minRows": 40
+        }
+      }
+    }
+  },
+  "resources": [
+    {
+      "name": "notices-per-year",
+      "path": "data/notices-per-year.csv",
+      "title": "Notices per year, by type",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the notice."
+          },
+          {
+            "name": "retractions",
+            "type": "integer",
+            "description": "Number of retraction notices that year."
+          },
+          {
+            "name": "expression_of_concerns",
+            "type": "integer",
+            "description": "Number of expression of concern notices that year."
+          },
+          {
+            "name": "corrections",
+            "type": "integer",
+            "description": "Number of correction notices that year."
+          },
+          {
+            "name": "reinstatements",
+            "type": "integer",
+            "description": "Number of reinstatement notices that year."
+          },
+          {
+            "name": "complete_year",
+            "type": "boolean",
+            "description": "False for the current, partial year."
+          }
+        ],
+        "primaryKey": [
+          "year"
+        ]
+      }
+    },
+    {
+      "name": "retractions-by-country",
+      "path": "data/retractions-by-country.csv",
+      "title": "Retractions by year and author country",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the retraction notice."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country in the authors' affiliations (a paper counts once for each country)."
+          },
+          {
+            "name": "retractions",
+            "type": "integer",
+            "description": "Number of retracted papers with an author from that country."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "country"
+        ]
+      }
+    },
+    {
+      "name": "retractions-by-publisher",
+      "path": "data/retractions-by-publisher.csv",
+      "title": "Retractions by year and publisher",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the retraction notice."
+          },
+          {
+            "name": "publisher",
+            "type": "string",
+            "description": "Publisher as Retraction Watch names it."
+          },
+          {
+            "name": "retractions",
+            "type": "integer",
+            "description": "Number of retractions."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "publisher"
+        ]
+      }
+    },
+    {
+      "name": "retractions-by-reason",
+      "path": "data/retractions-by-reason.csv",
+      "title": "Retractions by year and reason",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the retraction notice."
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "description": "Reason, from Retraction Watch's controlled list (a notice counts once for each reason it gives)."
+          },
+          {
+            "name": "retractions",
+            "type": "integer",
+            "description": "Number of retractions giving that reason."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "reason"
+        ]
+      }
+    },
+    {
+      "name": "notices",
+      "path": "data/notices.csv",
+      "title": "Every notice: retractions, expressions of concern, corrections and reinstatements",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "record_id",
+            "type": "integer",
+            "description": "Retraction Watch record identifier."
+          },
+          {
+            "name": "nature",
+            "type": "string",
+            "description": "Type of notice.",
+            "constraints": {
+              "enum": [
+                "retraction",
+                "expression_of_concern",
+                "correction",
+                "reinstatement"
+              ]
+            }
+          },
+          {
+            "name": "notice_date",
+            "type": "date",
+            "description": "Date of the notice."
+          },
+          {
+            "name": "original_date",
+            "type": "date",
+            "description": "Publication date of the original paper (blank if unknown)."
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "Title of the original paper."
+          },
+          {
+            "name": "journal",
+            "type": "string",
+            "description": "Journal or other venue."
+          },
+          {
+            "name": "publisher",
+            "type": "string",
+            "description": "Publisher."
+          },
+          {
+            "name": "countries",
+            "type": "string",
+            "description": "Countries in the authors' affiliations, separated by semicolons."
+          },
+          {
+            "name": "article_type",
+            "type": "string",
+            "description": "Article type (Retraction Watch's list), separated by semicolons."
+          },
+          {
+            "name": "reasons",
+            "type": "string",
+            "description": "Reasons given, from Retraction Watch's controlled list, separated by semicolons."
+          },
+          {
+            "name": "original_doi",
+            "type": "string",
+            "description": "DOI of the original paper, if any."
+          },
+          {
+            "name": "notice_doi",
+            "type": "string",
+            "description": "DOI of the notice, if any."
+          },
+          {
+            "name": "paywalled",
+            "type": "string",
+            "description": "Whether the notice was behind a paywall when recorded (Yes or No)."
+          }
+        ],
+        "primaryKey": [
+          "record_id"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "per-year",
+      "title": "Retractions hit a record 13,400 in 2023, most of them at one publisher, Hindawi",
+      "description": "Papers retracted each year, by date of the retraction notice, 1995 to 2025. The 2010-11 peak is mostly IEEE conference papers.",
+      "resourceName": "notices-per-year",
+      "specType": "plot",
+      "spec": {
+        "height": 340,
+        "marginLeft": 50,
+        "x": {
+          "tickFormat": "d",
+          "label": null,
+          "domain": [
+            1995,
+            2025
+          ]
+        },
+        "y": {
+          "grid": true,
+          "label": "Retractions per year"
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "retractions",
+            "fill": "#d1d5db",
+            "clip": true
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "retractions",
+            "stroke": "#111827",
+            "tip": true,
+            "clip": true
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2022.6,
+                "v": 13000,
+                "t": "2023: 13,400"
+              },
+              {
+                "year": 2010.5,
+                "v": 5600,
+                "t": "IEEE, 2010-11"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "t",
+            "fontSize": 11,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    }
+  ]
+}
