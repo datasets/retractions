@@ -76,7 +76,7 @@
             "description": "Number of retraction notices that year."
           },
           {
-            "name": "expression_of_concerns",
+            "name": "expressions_of_concern",
             "type": "integer",
             "description": "Number of expression of concern notices that year."
           },
