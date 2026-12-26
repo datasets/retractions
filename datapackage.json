@@ -287,7 +287,7 @@
     {
       "name": "per-year",
       "title": "Retractions hit a record 13,400 in 2023, most of them at one publisher, Hindawi",
-      "description": "Papers retracted each year, by date of the retraction notice, 1995 to 2025. The 2010-11 peak is mostly IEEE conference papers whose notice dates are uncertain.",
+      "description": "Papers retracted each year, by date of the retraction notice, since 1995. The 2010-11 peak is mostly IEEE conference papers whose notice dates are uncertain.",
       "resourceName": "notices-per-year",
       "specType": "plot",
       "spec": {
