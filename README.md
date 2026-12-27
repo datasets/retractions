@@ -1,7 +1,8 @@
-A 1923 case report in a Dutch medical journal was retracted as a hoax 80 years later. This dataset holds every notice in the Retraction Watch database, about 75,000 retractions, expressions of concern, corrections and reinstatements, with retractions counted by year, author country, publisher and reason. Crossref acquired the database in 2023 and made it public; Retraction Watch adds notices every working day.
+Dutch medical students faked a case of a man coughing up urine in 1923, and the journal took 80 years to retract it. This dataset holds every notice in the Retraction Watch database, about 75,000 retractions, expressions of concern, corrections and reinstatements, with retractions counted by year, author country, publisher and reason. Crossref acquired the database in 2023 and made it public; Retraction Watch adds notices every working day.
 
 ## What stands out
 
+- **The oldest retracted paper was a student prank.** The 1923 report in *Nederlands Tijdschrift voor Geneeskunde* was [faked by medical students](https://pubmed.ncbi.nlm.nih.gov/14735849/) who never expected the editors to print it. It was retracted in December 2003.
 - **2023 was the record year.** Journals retracted about 13,400 papers in 2023, more than twice as many as in 2022 or 2024. Almost 10,000 were at Hindawi, then owned by Wiley, which withdrew thousands of papers produced by paper mills.
 - **Paper mills are a recent problem.** Retractions citing paper mills, businesses that sell fabricated papers, were almost unknown before 2020; they account for about 11,700 retractions since, almost 60% of them in 2023.
 - **China appears on more than half.** Authors based in China are on about 37,600 retractions, 54% of the total, ahead of India and the United States (about 6,500 each); the Hindawi and IEEE mass retractions account for over 40% of China's total.
