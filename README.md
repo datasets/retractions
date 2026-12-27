@@ -1,4 +1,4 @@
-How many scientific papers are retracted, by whom and why? This dataset holds every notice in the Retraction Watch database, about 75,000 retractions, expressions of concern, corrections and reinstatements, with retractions counted by year, author country, publisher and reason. Crossref acquired the database in 2023 and made it public; Retraction Watch adds notices every working day.
+A 1923 case report in a Dutch medical journal was retracted as a hoax 80 years later. This dataset holds every notice in the Retraction Watch database, about 75,000 retractions, expressions of concern, corrections and reinstatements, with retractions counted by year, author country, publisher and reason. Crossref acquired the database in 2023 and made it public; Retraction Watch adds notices every working day.
 
 ## What stands out
 

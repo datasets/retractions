@@ -1,7 +1,7 @@
 {
   "name": "retractions",
   "title": "Retracted Scientific Papers (Retraction Watch)",
-  "description": "Journals retracted a record 13,400 papers in 2023, almost 10,000 of them from one publisher, Hindawi, after it found papers produced by paper mills. Every notice in the Retraction Watch database (retractions, expressions of concern, corrections and reinstatements), about 75,000, with retractions counted by year, author country, publisher and reason. From the Retraction Watch database, made public by Crossref, updated weekly.",
+  "description": "A 1923 medical case report was retracted as a hoax 80 years later. Journals retracted a record 13,400 papers in 2023, almost 10,000 of them from one publisher, Hindawi, after it found papers produced by paper mills. Every notice in the Retraction Watch database (retractions, expressions of concern, corrections and reinstatements), about 75,000, with retractions counted by year, author country, publisher and reason. From the Retraction Watch database, made public by Crossref, updated weekly.",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
