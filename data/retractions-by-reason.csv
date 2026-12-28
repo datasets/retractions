@@ -131,8 +131,10 @@ year,reason,retractions
 1990,Notice - Unable to Access via current resources,2
 1990,Bias Issues or Lack of Balance,1
 1990,Concerns/Issues about Third Party Involvement,1
+1990,Duplication of/in Article,1
 1990,Error in Analyses,1
 1990,Error in Results and/or Conclusions,1
+1990,Euphemisms for Duplication,1
 1990,Falsification/Fabrication of Data,1
 1990,Notice - Limited or No Information,1
 1990,Objections by Third Party,1
@@ -1489,10 +1491,10 @@ year,reason,retractions
 2016,Investigation by Company/Institution,199
 2016,Compromised Peer Review,189
 2016,Plagiarism of Text,180
-2016,Removed,178
+2016,Removed,179
 2016,Duplication of/in Image,165
 2016,Duplication of/in Article,133
-2016,Notice - Limited or No Information,128
+2016,Notice - Limited or No Information,129
 2016,Plagiarism of/in Article,123
 2016,Unreliable Results and/or Conclusions,122
 2016,Euphemisms for Plagiarism,117
@@ -1500,7 +1502,7 @@ year,reason,retractions
 2016,Manipulation of Images,113
 2016,Concerns/Issues about Data,112
 2016,Error in Data,107
-2016,Date of Article and/or Notice Unknown,102
+2016,Date of Article and/or Notice Unknown,103
 2016,Concerns/Issues about Authorship/Affiliation,99
 2016,Misconduct - Official Investigation(s) and/or Finding(s),82
 2016,Retract and Replace,80
@@ -1853,29 +1855,31 @@ year,reason,retractions
 2019,Salami Slicing,1
 2019,Temporary Removal,1
 2020,Concerns/Issues about Data,551
-2020,Date of Article and/or Notice Unknown,450
-2020,Investigation by Journal/Publisher,427
-2020,Euphemisms for Plagiarism,386
-2020,Plagiarism of/in Article,379
+2020,Date of Article and/or Notice Unknown,508
+2020,Investigation by Journal/Publisher,484
+2020,Euphemisms for Plagiarism,442
+2020,Plagiarism of/in Article,435
 2020,Duplication of/in Article,373
 2020,Duplication of/in Image,326
 2020,Investigation by Third Party,296
 2020,Unreliable Results and/or Conclusions,273
-2020,Removed,260
+2020,Removed,261
 2020,Paper Mill,246
-2020,Notice - Limited or No Information,242
+2020,Notice - Limited or No Information,243
 2020,Plagiarism of Text,228
 2020,Concerns/Issues about Image,220
 2020,Original Data and/or Images not Provided and/or not Available,198
 2020,Author Unresponsive,184
+2020,Error by Journal/Publisher,178
 2020,Investigation by Company/Institution,175
 2020,Error in Results and/or Conclusions,156
 2020,Error in Analyses,155
 2020,Concerns/Issues about Results and/or Conclusions,152
 2020,Error in Methods,146
 2020,Upgrade/Update of Prior Notice(s),136
+2020,Concerns/Issues about Article,127
 2020,Error in Data,127
-2020,Error by Journal/Publisher,121
+2020,Concerns/Issues about Peer Review,126
 2020,Manipulation of Images,121
 2020,Duplication of Content through Error by Journal/Publisher,112
 2020,Retract and Replace,106
@@ -1889,8 +1893,6 @@ year,reason,retractions
 2020,Falsification/Fabrication of Data,74
 2020,False/Forged Authorship,73
 2020,Unreliable Data,72
-2020,Concerns/Issues about Article,70
-2020,Concerns/Issues about Peer Review,69
 2020,Results Not Reproducible,69
 2020,Error in Image,63
 2020,Lack of IRB/IACUC Approval and/or Compliance,62
@@ -2326,35 +2328,35 @@ year,reason,retractions
 2024,Notice - Unable to Access via current resources,1
 2024,Updated to Correction,1
 2024,Withdrawn as Out of Date,1
-2025,Investigation by Journal/Publisher,5111
-2025,Unreliable Results and/or Conclusions,3289
+2025,Investigation by Journal/Publisher,5114
+2025,Unreliable Results and/or Conclusions,3293
 2025,Concerns/Issues about Referencing/Attributions,2876
 2025,Compromised Peer Review,2017
-2025,Investigation by Third Party,1834
+2025,Investigation by Third Party,1835
 2025,Computer-Aided Content or Computer-Generated Content,1276
 2025,Concerns/Issues about Third Party Involvement,1218
 2025,Objections by Author(s),1216
 2025,Paper Mill,1116
-2025,Concerns/Issues about Authorship/Affiliation,986
+2025,Concerns/Issues about Authorship/Affiliation,988
 2025,Concerns/Issues about Article,982
 2025,Concerns/Issues about Peer Review,919
 2025,Duplication of/in Image,764
-2025,Concerns/Issues about Data,720
+2025,Concerns/Issues about Data,723
 2025,Concerns/Issues about Image,631
 2025,Euphemisms for Duplication,629
 2025,Author Unresponsive,463
 2025,Unreliable Data,415
-2025,Concerns/Issues about Results and/or Conclusions,394
+2025,Concerns/Issues about Results and/or Conclusions,396
 2025,Date of Article and/or Notice Unknown,392
-2025,Investigation by Company/Institution,360
+2025,Investigation by Company/Institution,362
 2025,Euphemisms for Plagiarism,324
 2025,Original Data and/or Images not Provided and/or not Available,315
 2025,Duplication of Data,212
 2025,Conflict of Interest,192
-2025,Upgrade/Update of Prior Notice(s),186
+2025,Upgrade/Update of Prior Notice(s),187
 2025,Plagiarism of Image,163
 2025,Plagiarism of Data,135
-2025,Lack of IRB/IACUC Approval and/or Compliance,131
+2025,Lack of IRB/IACUC Approval and/or Compliance,132
 2025,Concerns/Issues about Methods,122
 2025,Plagiarism of/in Article,122
 2025,Duplication of/in Article,119
@@ -2364,7 +2366,7 @@ year,reason,retractions
 2025,Error in Image,86
 2025,Error in Methods,73
 2025,Error in Analyses,65
-2025,Concerns/Issues about Human Subject Welfare,63
+2025,Concerns/Issues about Human Subject Welfare,64
 2025,False/Forged Authorship,47
 2025,Error in Text,46
 2025,Informed/Patient Consent - None/Withdrawn,42
@@ -2413,84 +2415,84 @@ year,reason,retractions
 2025,Taken via Peer Review,1
 2025,Updated to Correction,1
 2025,Updated to Retraction,1
-2026,Investigation by Journal/Publisher,2281
-2026,Unreliable Results and/or Conclusions,1599
-2026,Objections by Author(s),1057
-2026,Compromised Peer Review,811
-2026,Concerns/Issues about Referencing/Attributions,798
-2026,Investigation by Third Party,625
-2026,Concerns/Issues about Data,608
-2026,Duplication of/in Image,523
-2026,Euphemisms for Duplication,460
-2026,Concerns/Issues about Results and/or Conclusions,372
-2026,Concerns/Issues about Article,368
-2026,Concerns/Issues about Image,341
-2026,Rogue Editor,333
-2026,Computer-Aided Content or Computer-Generated Content,322
-2026,Concerns/Issues about Peer Review,315
-2026,Concerns/Issues about Authorship/Affiliation,298
-2026,Author Unresponsive,291
-2026,Original Data and/or Images not Provided and/or not Available,275
-2026,Unreliable Data,232
-2026,Euphemisms for Plagiarism,224
-2026,Concerns/Issues about Methods,197
-2026,Date of Article and/or Notice Unknown,185
-2026,Plagiarism of Image,133
-2026,Upgrade/Update of Prior Notice(s),133
-2026,Removed,128
-2026,Duplication of Data,116
-2026,Lack of IRB/IACUC Approval and/or Compliance,113
-2026,Error by Journal/Publisher,109
-2026,Plagiarism of/in Article,97
-2026,Duplication of/in Article,96
-2026,Conflict of Interest,76
-2026,Lack of Approval from Third Party,73
-2026,Investigation by Company/Institution,68
-2026,Error in Text,62
-2026,Error in Analyses,61
-2026,Error in Methods,61
-2026,Concerns/Issues about Third Party Involvement,57
-2026,Error in Data,55
+2026,Investigation by Journal/Publisher,2338
+2026,Unreliable Results and/or Conclusions,1644
+2026,Objections by Author(s),1085
+2026,Compromised Peer Review,824
+2026,Concerns/Issues about Referencing/Attributions,803
+2026,Investigation by Third Party,645
+2026,Concerns/Issues about Data,623
+2026,Duplication of/in Image,548
+2026,Euphemisms for Duplication,485
+2026,Concerns/Issues about Results and/or Conclusions,377
+2026,Concerns/Issues about Article,375
+2026,Concerns/Issues about Image,353
+2026,Rogue Editor,341
+2026,Computer-Aided Content or Computer-Generated Content,328
+2026,Concerns/Issues about Peer Review,316
+2026,Concerns/Issues about Authorship/Affiliation,310
+2026,Author Unresponsive,299
+2026,Original Data and/or Images not Provided and/or not Available,287
+2026,Unreliable Data,245
+2026,Euphemisms for Plagiarism,231
+2026,Concerns/Issues about Methods,205
+2026,Date of Article and/or Notice Unknown,188
+2026,Plagiarism of Image,138
+2026,Upgrade/Update of Prior Notice(s),136
+2026,Removed,132
+2026,Duplication of Data,118
+2026,Lack of IRB/IACUC Approval and/or Compliance,117
+2026,Error by Journal/Publisher,110
+2026,Duplication of/in Article,102
+2026,Plagiarism of/in Article,99
+2026,Conflict of Interest,85
+2026,Lack of Approval from Third Party,74
+2026,Investigation by Company/Institution,72
+2026,Error in Analyses,64
+2026,Error in Methods,64
+2026,Error in Text,64
+2026,Concerns/Issues about Third Party Involvement,62
+2026,Error in Data,58
+2026,Manipulation of Images,50
 2026,Concerns/Issues about Human Subject Welfare,49
-2026,Manipulation of Images,49
+2026,Notice - Limited or No Information,40
 2026,False/Forged Affiliation,39
-2026,Notice - Limited or No Information,37
-2026,Results Not Reproducible,36
-2026,Cites Retracted Work,34
-2026,Error in Image,33
-2026,Error in Results and/or Conclusions,32
+2026,Results Not Reproducible,37
+2026,Error in Image,36
+2026,Cites Retracted Work,35
+2026,Error in Results and/or Conclusions,35
 2026,Falsification/Fabrication of Data,30
 2026,Plagiarism of Data,27
 2026,Duplication of Content through Error by Journal/Publisher,26
+2026,Informed/Patient Consent - None/Withdrawn,21
 2026,Concerns/Issues about Animal Welfare,20
-2026,Informed/Patient Consent - None/Withdrawn,20
-2026,Lack of Approval from Author,18
+2026,Lack of Approval from Author,19
+2026,Taken from Dissertation/Thesis,19
 2026,Falsification/Fabrication of Image,17
 2026,Manipulation of Data,17
 2026,False/Forged Authorship,16
-2026,Taken from Dissertation/Thesis,16
 2026,Misconduct - Official Investigation(s) and/or Finding(s),15
 2026,Misconduct by Author,15
 2026,Plagiarism of Text,15
 2026,Retract and Replace,14
 2026,Paper Mill,13
+2026,Lack of Approval from Company/Institution,12
 2026,Temporary Removal,12
-2026,Lack of Approval from Company/Institution,11
 2026,Notice - Lack of,11
 2026,Contamination of Cell Lines/Tissues,10
+2026,Error in Materials,9
+2026,Unreliable Image,9
 2026,Duplication of Text,8
-2026,Error in Materials,8
-2026,Unreliable Image,8
 2026,Breach of Policy by Author,7
 2026,Falsification/Fabrication of Results,6
 2026,Legal Reasons and/or Threats,6
 2026,Misconduct by Third Party,6
 2026,Copyright Claims,5
 2026,Not Presented at Conference,5
-2026,Taken via Translation,4
+2026,Taken via Translation,5
+2026,Error in Cell Lines/Tissues,3
 2026,Ethical Violations by Author,3
 2026,Bias Issues or Lack of Balance,2
-2026,Error in Cell Lines/Tissues,2
 2026,Miscommunication with/by Author,2
 2026,Taken via Peer Review,2
 2026,Criminal Proceedings,1

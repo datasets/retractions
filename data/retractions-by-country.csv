@@ -32,12 +32,12 @@ year,country,retractions
 1989,Israel,1
 1990,United States,10
 1990,France,2
+1990,United Kingdom,2
 1990,Canada,1
 1990,Germany,1
 1990,Japan,1
 1990,Netherlands,1
 1990,Switzerland,1
-1990,United Kingdom,1
 1990,Unknown,1
 1991,United States,18
 1991,Switzerland,2
@@ -925,7 +925,7 @@ year,country,retractions
 2016,China,402
 2016,United States,328
 2016,India,151
-2016,Iran,127
+2016,Iran,128
 2016,United Kingdom,99
 2016,Japan,69
 2016,Germany,58
@@ -1293,10 +1293,10 @@ year,country,retractions
 2019,Trinidad & Tobago,1
 2019,Uganda,1
 2019,Yemen,1
-2020,China,1149
+2020,China,1201
 2020,United States,466
 2020,Russia,465
-2020,India,202
+2020,India,208
 2020,Germany,104
 2020,United Kingdom,101
 2020,Iran,99
@@ -1310,8 +1310,8 @@ year,country,retractions
 2020,Netherlands,46
 2020,Brazil,44
 2020,Pakistan,43
+2020,Australia,40
 2020,Greece,40
-2020,Australia,39
 2020,Saudi Arabia,36
 2020,Turkey,35
 2020,Egypt,28
@@ -1341,9 +1341,9 @@ year,country,retractions
 2020,Honduras,8
 2020,Argentina,7
 2020,Czech Republic,7
+2020,Ethiopia,7
 2020,Mexico,7
 2020,Philippines,7
-2020,Ethiopia,6
 2020,Iraq,6
 2020,Jordan,6
 2020,Kazakhstan,6
@@ -1890,16 +1890,16 @@ year,country,retractions
 2024,Zimbabwe,1
 2025,China,2634
 2025,India,1119
-2025,Saudi Arabia,532
+2025,Saudi Arabia,533
 2025,Iraq,520
-2025,Russia,400
+2025,Russia,401
 2025,Pakistan,375
-2025,United States,371
+2025,United States,372
 2025,Iran,308
-2025,Egypt,285
+2025,Egypt,286
 2025,Uzbekistan,238
 2025,Malaysia,146
-2025,United Kingdom,133
+2025,United Kingdom,135
 2025,South Korea,132
 2025,Turkey,122
 2025,Nigeria,99
@@ -2014,48 +2014,48 @@ year,country,retractions
 2025,Slovenia,1
 2025,Tanzania,1
 2025,Trinidad & Tobago,1
-2026,China,1481
-2026,India,671
-2026,Saudi Arabia,363
-2026,United States,346
-2026,Pakistan,206
-2026,Egypt,201
-2026,Iran,133
-2026,Turkey,124
-2026,United Kingdom,106
+2026,China,1529
+2026,India,683
+2026,Saudi Arabia,373
+2026,United States,363
+2026,Pakistan,214
+2026,Egypt,210
+2026,Iran,136
+2026,Turkey,125
+2026,United Kingdom,109
+2026,South Korea,101
 2026,Iraq,98
-2026,South Korea,96
-2026,Malaysia,90
-2026,Italy,84
-2026,Germany,80
-2026,France,65
-2026,Australia,61
-2026,Taiwan,57
+2026,Malaysia,94
+2026,Germany,87
+2026,Italy,86
+2026,France,66
+2026,Australia,63
+2026,Taiwan,60
 2026,Bangladesh,54
-2026,Vietnam,52
-2026,Poland,51
-2026,South Africa,50
-2026,Russia,44
-2026,Spain,42
-2026,Nigeria,40
-2026,Jordan,37
-2026,Canada,34
-2026,Ethiopia,34
-2026,Thailand,33
-2026,Japan,30
-2026,United Arab Emirates,30
-2026,Lebanon,27
-2026,Indonesia,26
-2026,Netherlands,26
-2026,Sweden,24
-2026,Brazil,23
-2026,Azerbaijan,22
+2026,South Africa,53
+2026,Vietnam,53
+2026,Poland,52
+2026,Russia,45
+2026,Spain,43
+2026,Nigeria,41
+2026,Jordan,40
+2026,Ethiopia,37
+2026,Canada,36
+2026,Thailand,35
+2026,Japan,33
+2026,United Arab Emirates,32
+2026,Lebanon,28
+2026,Indonesia,27
+2026,Netherlands,27
+2026,Sweden,26
+2026,Brazil,24
+2026,Azerbaijan,23
 2026,Ireland,21
 2026,Romania,19
 2026,Switzerland,18
+2026,Hong Kong,17
 2026,Philippines,17
 2026,Algeria,16
-2026,Hong Kong,16
 2026,Kazakhstan,15
 2026,Mexico,15
 2026,Oman,13
@@ -2070,29 +2070,30 @@ year,country,retractions
 2026,New Zealand,10
 2026,Portugal,10
 2026,Serbia,10
+2026,Singapore,10
 2026,Ukraine,10
+2026,Unknown,10
 2026,Belgium,9
 2026,Denmark,9
 2026,Hungary,9
 2026,Kuwait,9
 2026,Nepal,9
-2026,Singapore,9
-2026,Unknown,9
-2026,Slovakia,8
-2026,Tanzania,8
-2026,Yemen,8
-2026,Cameroon,7
-2026,Ghana,7
-2026,Greece,7
+2026,Slovakia,9
+2026,Tanzania,9
+2026,Yemen,9
+2026,Cameroon,8
+2026,Ghana,8
+2026,Greece,8
 2026,Palestine,7
+2026,Qatar,7
+2026,Ecuador,6
 2026,Israel,6
-2026,Qatar,6
 2026,Colombia,5
-2026,Ecuador,5
 2026,Peru,5
 2026,Bahrain,4
 2026,Sri Lanka,4
 2026,Uzbekistan,4
+2026,Afghanistan,3
 2026,Argentina,3
 2026,Armenia,3
 2026,Belarus,3
@@ -2102,7 +2103,6 @@ year,country,retractions
 2026,Myanmar (formerly Burma),3
 2026,Senegal,3
 2026,Uganda,3
-2026,Afghanistan,2
 2026,Botswana,2
 2026,Bulgaria,2
 2026,Burkina Faso,2
